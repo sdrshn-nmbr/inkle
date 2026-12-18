@@ -1,0 +1,164 @@
+{
+  "draft": "736501c3901cfc6bbb53ba382781eb0e5d9ad66a",
+  "target": "b6a99534467840620d411e4cd4ad5819b2610d9c",
+  "backend": "cpu",
+  "engine_check": {
+    "values": 804096,
+    "max_abs_error": 0.031248092651367188
+  },
+  "examples": [
+    {
+      "prefixes": [
+        "jnp",
+        "pl"
+      ],
+      "token_ids": [
+        [
+          73,
+          12766
+        ],
+        [
+          528
+        ]
+      ],
+      "candidates": [
+        ".arange",
+        ".load"
+      ],
+      "bias_margin": [
+        5.097161769866943,
+        0.8940223455429077
+      ],
+      "swap_delta": -4.203139305114746
+    },
+    {
+      "prefixes": [
+        "jnp",
+        "np"
+      ],
+      "token_ids": [
+        [
+          73,
+          12766
+        ],
+        [
+          12766
+        ]
+      ],
+      "candidates": [
+        ".arange",
+        ".load"
+      ],
+      "bias_margin": [
+        5.097161769866943,
+        5.097161769866943
+      ],
+      "swap_delta": 0.0
+    },
+    {
+      "prefixes": [
+        "a[",
+        "a("
+      ],
+      "token_ids": [
+        [
+          64,
+          58
+        ],
+        [
+          64,
+          7
+        ]
+      ],
+      "candidates": [
+        "0",
+        "1"
+      ],
+      "bias_margin": [
+        3.303903579711914,
+        -0.4749755859375
+      ],
+      "swap_delta": -3.778879165649414
+    }
+  ],
+  "files": [
+    {
+      "file": "update_kv_cache.py",
+      "sha256": "d884d2f48ff63eb88270ed69d6e0c37b13049cd9100bf686859a627d673793bc",
+      "transitions": 2835,
+      "mean_bias": 3.865747736192044,
+      "shuffle_mean": -0.30674816466374083,
+      "matched_shuffle_mean": 0.5943684701147345,
+      "matched_difference": 3.2713792660773096
+    },
+    {
+      "file": "ragged_paged_attention.py",
+      "sha256": "7045fe655c02d1b3154a4e439ad7b16fb7e77dd4123e5d9f07d1219c6de90dd5",
+      "transitions": 19103,
+      "mean_bias": 3.4895658449870512,
+      "shuffle_mean": -0.33526367288491454,
+      "matched_shuffle_mean": 0.597726770062139,
+      "matched_difference": 2.891839074924912
+    },
+    {
+      "file": "dspark.py",
+      "sha256": "dcf77094dd505f0ec3f9e3384d21563d8171cd82dfd97f0454eb1958340ddd8c",
+      "transitions": 6386,
+      "mean_bias": 3.9003715742387595,
+      "shuffle_mean": -0.3092377475400678,
+      "matched_shuffle_mean": 0.7346713642962878,
+      "matched_difference": 3.1657002099424716
+    },
+    {
+      "file": "g42_verifier.py",
+      "sha256": "9e752ccd7c40c9e21a2d81786c6a36286e34fb791ec5a45a9d793658989d6659",
+      "transitions": 1290,
+      "mean_bias": 4.735109981443993,
+      "shuffle_mean": -0.3351922702411171,
+      "matched_shuffle_mean": 0.6578611408430115,
+      "matched_difference": 4.077248840600982
+    },
+    {
+      "file": "megakernel_contract.py",
+      "sha256": "8f4165d894c296975d9b75c55a3f47e501b66c9fa384198a3930640a74eab6c3",
+      "transitions": 2350,
+      "mean_bias": 4.131664442993859,
+      "shuffle_mean": -0.3448762601150556,
+      "matched_shuffle_mean": 0.41781787337600584,
+      "matched_difference": 3.7138465696178535
+    }
+  ],
+  "packing": {
+    "backend": "cpu",
+    "logical_cache_shape": [
+      2,
+      128,
+      8,
+      2,
+      128
+    ],
+    "checked_elements": 524288,
+    "bytes_per_element": 2,
+    "input_bit_to_output_element_stride": {
+      "column[0]": 1,
+      "column[1]": 2,
+      "column[2]": 4,
+      "column[3]": 8,
+      "column[4]": 16,
+      "column[5]": 32,
+      "column[6]": 64,
+      "head[0]": 256,
+      "head[1]": 512,
+      "head[2]": 1024,
+      "token[0]": 2048,
+      "token[1]": 4096,
+      "token[2]": 8192,
+      "token[3]": 16384,
+      "token[4]": 32768,
+      "token[5]": 65536,
+      "token[6]": 131072,
+      "page[0]": 262144,
+      "kind[0]": 128
+    }
+  }
+}
